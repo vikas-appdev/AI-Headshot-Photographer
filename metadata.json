@@ -1,0 +1,5 @@
+{
+  "name": "AI Headshot Photographer",
+  "description": "Upload a casual selfie, select a desired professional style, and the app will generate a high-quality, professional headshot using AI. Styles include Corporate, Tech Office, and Outdoor settings.",
+  "requestFramePermissions": []
+}
